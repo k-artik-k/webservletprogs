@@ -1,0 +1,70 @@
+<web-app>
+
+    <!-- Program 1 -->
+    <servlet>
+        <servlet-name>DisplayServlet</servlet-name>
+        <servlet-class>DisplayServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DisplayServlet</servlet-name>
+        <url-pattern>/display</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Program 2 -->
+    <servlet>
+        <servlet-name>First</servlet-name>
+        <servlet-class>FirstServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>First</servlet-name>
+        <url-pattern>/first</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>Second</servlet-name>
+        <servlet-class>SecondServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Second</servlet-name>
+        <url-pattern>/second</url-pattern>
+    </servlet-mapping>
+
+
+
+<!-- Program 3 -->
+<servlet>
+    <servlet-name>DateServlet</servlet-name>
+    <servlet-class>DateServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DateServlet</servlet-name>
+    <url-pattern>/date</url-pattern>
+</servlet-mapping>
+
+<!-- Program 4 -->
+<servlet>
+    <servlet-name>URL1</servlet-name>
+    <servlet-class>URLServlet1</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>URL1</servlet-name>
+    <url-pattern>/url1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>URL2</servlet-name>
+    <servlet-class>URLServlet2</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>URL2</servlet-name>
+    <url-pattern>/url2</url-pattern>
+</servlet-mapping>
+
+</web-app>
